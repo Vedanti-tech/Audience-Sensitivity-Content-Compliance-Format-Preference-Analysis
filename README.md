@@ -1,5 +1,13 @@
 # France Top 50 — Audience Sensitivity, Content Compliance & Format Preference Analysis
 
+# 🚀 Predictive Maintenance System
+
+## 🌐 Live Demo
+
+👉 👉 **[Try the App Here](https://ac536fgc2hrbsggvnsadt9.streamlit.app)**
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ac536fgc2hrbsggvnsadt9.streamlit.app)
+
 Project for **Atlantic Recording Corporation** (via Unified Mentor).
 
 ## 1. Project Structure
